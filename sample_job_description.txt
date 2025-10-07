@@ -1,0 +1,23 @@
+We are hiring a Machine Learning Engineer with strong Python skills.
+
+Required Qualifications:
+- Bachelor's degree in Computer Science or related field
+- 3+ years of experience in machine learning
+- Proficiency in Python programming
+- Experience with TensorFlow or PyTorch
+- Strong knowledge of pandas, numpy, and scikit-learn
+- Experience with SQL databases
+
+Preferred Skills:
+- Experience with cloud platforms (AWS, GCP, Azure)
+- Knowledge of Docker and Kubernetes
+- Experience with MLOps tools
+- Strong problem-solving skills
+- Excellent communication abilities
+
+Responsibilities:
+- Develop and deploy machine learning models
+- Preprocess and analyze large datasets
+- Collaborate with data scientists and engineers
+- Optimize model performance and scalability
+- Implement CI/CD pipelines for ML systems
